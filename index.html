@@ -1,0 +1,80 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>NEON REFLEX | Reaction Tester</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <main class="container">
+
+        <header>
+            <h1>NEON<span>REFLEX</span></h1>
+            <p>TEST YOUR REFLEXES</p>
+        </header>
+
+        <section class="game-panel">
+
+            <div class="status" id="status">
+                SYSTEM READY
+            </div>
+
+            <div class="reaction-box" id="reactionBox">
+                <h2 id="message">READY?</h2>
+                <p id="instruction">Click below to begin</p>
+            </div>
+
+            <button id="startBtn">INITIALIZE TEST</button>
+
+            <div class="stats">
+                <div class="stat">
+                    <h3 id="lastScore">--</h3>
+                    <p>LAST SCORE</p>
+                </div>
+
+                <div class="stat">
+                    <h3 id="bestScore">--</h3>
+                    <p>BEST SCORE</p>
+                </div>
+
+                <div class="stat">
+                    <h3 id="averageScore">--</h3>
+                    <p>AVERAGE</p>
+                </div>
+            </div>
+
+            <!-- NEW RESULTS SECTION -->
+            <div class="results-panel" id="resultsPanel" hidden>
+                <h2>SESSION RESULTS</h2>
+
+                <div class="round-results" id="roundResults">
+                    <!-- Round scores will appear here -->
+                </div>
+
+                <div class="final-result">
+                    <h3 id="finalAverage">--</h3>
+                    <p>SESSION AVERAGE</p>
+
+                    <h3 id="sessionBest">--</h3>
+                    <p>SESSION BEST</p>
+                </div>
+
+                <p id="performanceMessage">
+                    CHALLENGE COMPLETE
+                </p>
+            </div>
+
+        </section>
+
+        <footer>
+            NEON REFLEX SYSTEM // VERSION 1.0
+        </footer>
+
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
